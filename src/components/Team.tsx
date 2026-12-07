@@ -11,13 +11,13 @@ const team = [
     image: "/images/gisela-rua-portrait.webp",
   },
   {
-    name: "Jairo Alonso Mejía Arcila",
-    role: "Psicólogo | Facilitador del encuentro",
+    name: "John Jairo Lopera Montoya",
+    role: "Terapeuta complementario | Facilitador del encuentro",
     bio: [
-      "Psicólogo de la Universidad Católica Luis Amigó, con experiencia en acompañamiento individual, de pareja y familiar. Su trayectoria incluye la comunicación asertiva, el fortalecimiento de vínculos y la resolución de conflictos.",
-      "En Encuentro, Jairo acompañará y facilitará las dinámicas del evento, contribuyendo a crear un ambiente de confianza, respeto y conexión auténtica entre los participantes.",
+      "Terapeuta complementario con formación en constelaciones familiares y experiencia en acompañamiento individual, de pareja y grupal. Su enfoque integra la escucha activa, el autoconocimiento y la comprensión de los vínculos humanos.",
+      "En Encuentro, facilitará dinámicas que permitan romper el hielo, generar confianza y propiciar conexiones auténticas en un ambiente cálido, respetuoso y natural.",
     ],
-    image: "/images/jairo-mejia-portrait.webp",
+    image: "/images/jairo-lopera-portrait.webp",
   },
 ];
 
