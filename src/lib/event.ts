@@ -16,6 +16,6 @@ export const encuentroEvent: EncuentroEvent = {
   locationConfirmed: true,
   ageGroup: "Convocatoria abierta a todos los rangos de edad habilitados",
   groupAssignment: "Organización de grupos manual, a cargo del organizador",
-  price: "COP $130.000",
+  price: "$49.000 COP — Refrigerio incluido",
   status: "Abierto",
 };
