@@ -16,16 +16,26 @@ export function Hero() {
 
         <div className="order-2 text-center lg:order-1 lg:text-left">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-rose-600">
-            Encuentro
+            Speed Dating · Medellín
           </p>
           <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl lg:text-6xl">
-            Donde el amor se encuentra cara a cara.
+            Menos pantallas. Más química.
           </h1>
-          <p className="mx-auto mt-6 max-w-md text-lg text-stone-600 lg:mx-0">
-            Para personas que buscan una relación sólida y estable.
+          <p className="mx-auto mt-4 max-w-md text-lg font-semibold text-stone-900 lg:mx-0">
+            Varias citas. Una sola noche.
+          </p>
+          <p className="mx-auto mt-4 max-w-md text-stone-600 lg:mx-0">
+            Conoce diferentes personas en conversaciones de pocos minutos.
+            Disfruta, conversa y decide con quién te gustaría volver a
+            encontrarte.
+          </p>
+          <p className="mt-4 text-sm font-semibold text-rose-600">
+            Sin promesas. Sin presión.
           </p>
           <p className="mt-6 text-sm font-medium text-stone-500">
-            Edades: 25–34 · 35–49 · 50–65 · Encuentros heterosexuales
+            Edades: 25–34 · 35–49 · 50–65
+            <br />
+            Encuentros heterosexuales.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
             <a

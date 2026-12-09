@@ -1,13 +1,18 @@
 const items = [
   {
-    title: "Espacios cuidados",
+    title: "Lugares públicos",
     description:
-      "Cada encuentro sucede en un lugar público, con un anfitrión presente durante toda la noche.",
+      "Nuestros encuentros se realizan en establecimientos abiertos al público, con un anfitrión presente durante la experiencia.",
   },
   {
-    title: "Contacto con consentimiento",
+    title: "Respeto y libertad",
     description:
-      "Nunca compartimos tu teléfono o redes sociales. Solo lo hacemos si tú y la otra persona expresan interés después del encuentro.",
+      "Participa a tu ritmo. No tienes ninguna obligación de compartir tus datos de contacto ni de volver a encontrarte con otra persona.",
+  },
+  {
+    title: "Privacidad",
+    description:
+      "Solo compartimos tus datos de contacto con otro participante cuando existe interés mutuo y ambos lo autorizan.",
   },
 ];
 
@@ -19,7 +24,7 @@ export function Security() {
           <h2 className="font-display text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">
             Espacio Seguro
           </h2>
-          <p className="mt-4 text-stone-600">Tu tranquilidad es parte del diseño.</p>
+          <p className="mt-4 text-stone-600">Disfruta del encuentro con tranquilidad.</p>
         </div>
 
         <div className="mt-14 space-y-8">

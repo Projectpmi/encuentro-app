@@ -1,12 +1,10 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
+import { WhatToExpect } from "@/components/WhatToExpect";
 import { HowItWorks } from "@/components/HowItWorks";
-import { Differentiation } from "@/components/Differentiation";
 import { UpcomingEvents } from "@/components/UpcomingEvents";
-import { WhyEncuentro } from "@/components/WhyEncuentro";
 import { Security } from "@/components/Security";
 import { FAQ } from "@/components/FAQ";
-import { Team } from "@/components/Team";
 import { Footer } from "@/components/Footer";
 
 export default function Home() {
@@ -15,13 +13,11 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <WhyEncuentro />
+        <WhatToExpect />
         <HowItWorks />
-        <Differentiation />
         <UpcomingEvents />
         <Security />
         <FAQ />
-        <Team />
       </main>
       <Footer />
     </>

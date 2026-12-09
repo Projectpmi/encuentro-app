@@ -19,9 +19,9 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Encuentro — Donde el amor se encuentra cara a cara",
+  title: "Encuentro | Speed Dating en Medellín",
   description:
-    "Para personas que buscan una relación sólida y estable. Conócete cara a cara en encuentros con perfiles alineados a los tuyos.",
+    "Conoce nuevas personas en una sola noche. Speed Dating presencial en Medellín, con buenas conversaciones y sin presión. Descubre nuestros próximos encuentros.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

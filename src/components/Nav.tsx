@@ -3,9 +3,9 @@
 import { useState } from "react";
 
 const links = [
+  { href: "#que-te-espera", label: "Qué te espera" },
   { href: "#como-funciona", label: "Cómo funciona" },
   { href: "#proximos-encuentros", label: "Próximos encuentros" },
-  { href: "#por-que-encuentro", label: "Por qué Encuentro" },
   { href: "#seguridad", label: "Seguridad" },
   { href: "#faq", label: "Preguntas frecuentes" },
 ];
@@ -36,7 +36,7 @@ export function Nav() {
           href="#proximos-encuentros"
           className="hidden rounded-full bg-rose-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-rose-700 lg:inline-block"
         >
-          Encontrar mi próximo encuentro
+          Ver próximos encuentros
         </a>
 
         <button
@@ -85,7 +85,7 @@ export function Nav() {
               onClick={() => setOpen(false)}
               className="mt-2 rounded-full bg-rose-600 px-5 py-2.5 text-center text-sm font-semibold text-white"
             >
-              Encontrar mi próximo encuentro
+              Ver próximos encuentros
             </a>
           </nav>
         </div>

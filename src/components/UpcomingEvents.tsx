@@ -7,10 +7,10 @@ export function UpcomingEvents() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="font-display text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">
-            Próximo encuentro
+            Próximos encuentros
           </h2>
           <p className="mt-4 text-stone-600">
-            Cupos limitados, grupo pequeño y cuidadosamente seleccionado.
+            Elige tu próximo encuentro. Cupos limitados y grupos pequeños.
           </p>
         </div>
 
@@ -34,6 +34,10 @@ export function UpcomingEvents() {
             <RegistrationCTA className="mt-6 inline-block rounded-full bg-rose-600 px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-rose-700">
               Reservar mi lugar
             </RegistrationCTA>
+            <p className="mt-3 text-xs text-stone-500">
+              Completa el formulario de inscripción. Te contactaremos para
+              gestionar el pago y confirmar tu cupo.
+            </p>
           </div>
         </div>
       </div>

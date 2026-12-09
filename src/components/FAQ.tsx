@@ -4,24 +4,54 @@ import { useState } from "react";
 
 const faqs = [
   {
+    question: "¿Qué es Speed Dating?",
+    answer:
+      "Es una forma de conocer a varias personas en una sola noche mediante conversaciones individuales de pocos minutos. Cuando termina una conversación, pasas a conocer a otra persona.",
+  },
+  {
     question: "¿Qué es Encuentro?",
     answer:
-      "Un espacio para conocer en persona a otras personas con intención real de construir una relación, sin la fatiga de las apps de citas.",
+      "Encuentro organiza experiencias de Speed Dating presencial en Medellín, en un ambiente agradable, relajado y respetuoso.",
   },
   {
-    question: "¿Esto es speed dating?",
+    question: "¿Tengo que estar buscando una relación seria?",
     answer:
-      "No. No hay rotación cronometrada ni presión de tiempo: cada encuentro reúne a un grupo pequeño con perfiles alineados entre sí.",
+      "No. Basta con tener ganas de conocer nuevas personas y participar con respeto y honestidad. No necesitas tener expectativas sentimentales definidas.",
   },
   {
-    question: "¿Garantizan que encontraré pareja?",
+    question: "¿Puedo asistir solo o sola?",
     answer:
-      "No podemos garantizar resultados, pero sí creamos las condiciones para conocer personas relevantes: perfiles alineados, ambiente cuidado y conversación cara a cara.",
+      "¡Claro! Puedes venir por tu cuenta. Nuestro anfitrión te explicará la dinámica y coordinará las conversaciones.",
   },
   {
-    question: "¿Compartirán mi teléfono con otros participantes?",
+    question: "¿Qué pasa si no sé de qué hablar?",
     answer:
-      "Nunca. Tu información de contacto solo se comparte si tú y la otra persona expresan interés mutuo después del encuentro.",
+      "No te preocupes. Tendremos preguntas sugeridas para romper el hielo y facilitar las conversaciones.",
+  },
+  {
+    question: "¿Con cuántas personas voy a conversar?",
+    answer:
+      "Conocerás a varias personas durante el encuentro. El número de conversaciones dependerá del grupo y de la asistencia efectiva.",
+  },
+  {
+    question: "¿Qué pasa si alguien me gusta?",
+    answer:
+      "Al finalizar, podrás indicarnos de forma privada a quién te gustaría volver a ver. Si esa persona también está interesada, los ponemos en contacto con su autorización.",
+  },
+  {
+    question: "¿Qué pasa si no conecto con nadie?",
+    answer:
+      "No pasa nada. Encuentro también es una oportunidad para disfrutar de una noche diferente, conversar y conocer nuevas personas.",
+  },
+  {
+    question: "¿Cómo confirmo mi reserva?",
+    answer:
+      "Completa el formulario de inscripción. Nuestro equipo te contactará para gestionar el pago y confirmar tu cupo.",
+  },
+  {
+    question: "¿Compartirán mis datos de contacto?",
+    answer:
+      "Solo compartiremos tus datos de contacto con otro participante cuando exista interés mutuo y ambos lo autoricen.",
   },
 ];
 

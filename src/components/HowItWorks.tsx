@@ -3,27 +3,27 @@ import Image from "next/image";
 const steps = [
   {
     number: "1",
-    title: "Construyamos juntos tu perfil",
+    title: "Inscríbete",
     description:
-      "Cuéntanos quién eres, qué buscas y qué es importante para ti en una relación.",
+      "Elige tu encuentro y completa un breve formulario. Te contactaremos para gestionar tu reserva.",
   },
   {
     number: "2",
-    title: "Alineación de perfiles",
+    title: "Llega y conversa",
     description:
-      "Organizamos los encuentros considerando edad, preferencias, intención de relación y criterios relevantes compartidos.",
+      "Nuestro anfitrión te recibe y te explica la dinámica. Te sientas con una persona y tienes unos minutos para conocerla.",
   },
   {
     number: "3",
-    title: "Encuentros personales",
+    title: "Cambia de persona",
     description:
-      "Participa en una noche pensada para conectar, no para competir. Conoce cara a cara a varias personas con perfiles alineados al tuyo.",
+      "Cuando termina el tiempo, comienza una nueva conversación. Así conoces a varias personas durante la noche.",
   },
   {
     number: "4",
     title: "Tú decides",
     description:
-      "Después del encuentro, indícanos de forma privada a quién te gustaría volver a ver. Solo compartimos el contacto cuando el interés es mutuo.",
+      "Al finalizar, indícanos de forma privada a quién te gustaría volver a ver. Si el interés es mutuo, compartimos sus datos de contacto con autorización.",
   },
 ];
 
@@ -46,9 +46,8 @@ export function HowItWorks() {
           </h2>
 
           <p className="mt-4 text-stone-600">
-            ¡Bienvenid@! Gracias por confiar en Encuentro. Cuidamos tu información con
-            el mismo respeto con el que cuidamos tu tiempo: solo la usamos para
-            organizar encuentros pensados para ti.
+            El Speed Dating es una forma sencilla y divertida de conocer a
+            varias personas en una sola noche.
           </p>
 
           <div className="mt-10 space-y-8">
@@ -64,6 +63,12 @@ export function HowItWorks() {
               </div>
             ))}
           </div>
+
+          <p className="mt-10 text-sm font-medium text-stone-700">
+            ¿Hay química? ¡Genial!
+            <br />
+            ¿No la hay? Has disfrutado de una noche diferente.
+          </p>
         </div>
       </div>
     </section>
