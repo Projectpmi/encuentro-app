@@ -14,11 +14,6 @@ const faqs = [
       "Encuentro organiza experiencias de Speed Dating presencial en Medellín, en un ambiente agradable, relajado y respetuoso.",
   },
   {
-    question: "¿Tengo que estar buscando una relación seria?",
-    answer:
-      "No. Basta con tener ganas de conocer nuevas personas y participar con respeto y honestidad. No necesitas tener expectativas sentimentales definidas.",
-  },
-  {
     question: "¿Puedo asistir solo o sola?",
     answer:
       "¡Claro! Puedes venir por tu cuenta. Nuestro anfitrión te explicará la dinámica y coordinará las conversaciones.",
